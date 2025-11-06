@@ -1,2 +1,1 @@
-# CRYPTO-BROZ
-Landing page repo
+![CRYPTO-BROZ Banner](banner.png)
